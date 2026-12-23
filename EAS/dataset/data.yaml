@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['parfum', 'tumbler']
+
+roboflow:
+  workspace: robotika-tqpgt
+  project: eas-robotika
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/robotika-tqpgt/eas-robotika/1
